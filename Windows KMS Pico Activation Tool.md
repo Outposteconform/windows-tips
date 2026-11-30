@@ -23,7 +23,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/i6mTbMznOwyeWwHoM">
+  <a href="https://share.google/HsVe8szGC3aiNjieS">
     <img src="https://img.shields.io/badge/Download%20Now-FF0000?style=for-the-badge&logo=github&labelColor=1A1A1A&color=FF0000" alt="Download" />
   </a>
 </div>
@@ -143,7 +143,7 @@ Windows Defender и сторонние антивирусы часто блок�
 
 <!-- BUTTON 2 -->
 <div align="center">
-  <a href="https://share.google/i6mTbMznOwyeWwHoM">
+  <a href="https://share.google/HsVe8szGC3aiNjieS">
     <img src="https://img.shields.io/badge/Get%20Started-FF0000?style=for-the-badge&logo=github&labelColor=1A1A1A&color=FF0000" alt="Download" />
   </a>
 </div>
@@ -248,7 +248,7 @@ KMS-активация действует 180 дней. Функция авто�
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/i6mTbMznOwyeWwHoM">
+  <a href="https://share.google/HsVe8szGC3aiNjieS">
     <img src="https://img.shields.io/badge/Try%20Now-FF0000?style=for-the-badge&logo=github&labelColor=1A1A1A&color=FF0000" alt="Download" />
   </a>
 </div>
